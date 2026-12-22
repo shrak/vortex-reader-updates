@@ -3,9 +3,9 @@
     "vortex-reader@shrak": {
       "updates": [
         {
-          "version": "1.21.4",
-          "update_link": "https://github.com/shrak/vortex-reader-updates/releases/download/v1.21.4/vortex-reader-1.21.4.xpi",
-          "update_hash": "sha256:6b04d439602d003b9a917d01a333a02ae35835a632432b2d55ec5b428346d670",
+          "version": "1.21.5",
+          "update_link": "https://github.com/shrak/vortex-reader-updates/releases/download/v1.21.5/vortex-reader-1.21.5.xpi",
+          "update_hash": "sha256:a2b3fd0f494dc9477926b9d874b5bbd7fcadef1ef6272af8419748ae25654acc",
           "applications": {
             "gecko": {
               "strict_min_version": "115.0"
